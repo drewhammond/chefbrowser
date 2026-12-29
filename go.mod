@@ -3,7 +3,7 @@ module github.com/drewhammond/chefbrowser
 go 1.27.0
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/foolin/goview v0.3.0
 	github.com/go-chef/chef v0.30.1
 	github.com/go-viper/encoding/ini v0.1.1
